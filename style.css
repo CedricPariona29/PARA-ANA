@@ -1,0 +1,382 @@
+/* ===========================
+   CONFIGURACIÓN GENERAL
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:linear-gradient(135deg,#ffd6e7,#fff1f6,#ffeaf2);
+
+    min-height:100vh;
+
+    overflow-x:hidden;
+
+    color:#444;
+}
+
+
+/* ===========================
+   CORAZONES
+=========================== */
+
+#hearts-container{
+
+    position:fixed;
+
+    width:100%;
+    height:100%;
+
+    top:0;
+    left:0;
+
+    pointer-events:none;
+
+    overflow:hidden;
+
+    z-index:-1;
+
+}
+
+
+/* ===========================
+   SECCIONES
+=========================== */
+
+section{
+
+    min-height:100vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:60px 25px;
+
+}
+
+
+.hidden{
+
+    display:none;
+
+}
+
+
+/* ===========================
+   TITULOS
+=========================== */
+
+h1{
+
+    font-size:70px;
+
+    color:#ff3f81;
+
+    font-family:'Dancing Script',cursive;
+
+    margin-bottom:20px;
+
+}
+
+
+h2{
+
+    font-size:38px;
+
+    margin-bottom:25px;
+
+    color:#e91e63;
+
+}
+
+
+h3{
+
+    color:#ff5b95;
+
+    margin-bottom:18px;
+
+}
+
+
+.frase{
+
+    font-size:20px;
+
+    max-width:700px;
+
+    margin-bottom:40px;
+
+}
+
+
+/* ===========================
+   BOTONES
+=========================== */
+
+button{
+
+    padding:16px 40px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:#ff4f8b;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+    transition:.35s;
+
+    box-shadow:0 10px 30px rgba(255,80,130,.35);
+
+}
+
+
+button:hover{
+
+    transform:translateY(-5px) scale(1.05);
+
+    background:#ff2c73;
+
+}
+
+
+.next{
+
+    margin-top:50px;
+
+}
+
+
+
+/* ===========================
+   SOBRE
+=========================== */
+
+.envelope{
+
+    width:520px;
+
+    max-width:95%;
+
+    background:white;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:0 20px 50px rgba(0,0,0,.12);
+
+    margin-top:40px;
+
+}
+
+
+.tapa{
+
+    height:70px;
+
+    background:#ff7cab;
+
+}
+
+
+.carta{
+
+    padding:35px;
+
+}
+
+
+.carta p{
+
+    margin-top:18px;
+
+    line-height:1.8;
+
+    min-height:25px;
+
+}
+
+
+
+
+/* ===========================
+   TARJETAS
+=========================== */
+
+.card{
+
+    width:650px;
+
+    max-width:95%;
+
+    background:rgba(255,255,255,.55);
+
+    backdrop-filter:blur(10px);
+
+    padding:30px;
+
+    border-radius:18px;
+
+    margin:20px;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+}
+
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+
+
+
+/* ===========================
+   REGALO
+=========================== */
+
+.gift-box{
+
+    font-size:150px;
+
+    margin:40px 0;
+
+    animation:rebote 1.5s infinite;
+
+}
+
+
+@keyframes rebote{
+
+    0%{transform:translateY(0);}
+
+    50%{transform:translateY(-18px);}
+
+    100%{transform:translateY(0);}
+
+}
+
+
+
+/* ===========================
+   FINAL
+=========================== */
+
+#final h1{
+
+    animation:latido 1.2s infinite;
+
+}
+
+
+@keyframes latido{
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.15);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}
+
+
+
+/* ===========================
+   CONFETI
+=========================== */
+
+#confetti{
+
+    position:fixed;
+
+    inset:0;
+
+    pointer-events:none;
+
+}
+
+
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+    h1{
+
+        font-size:50px;
+
+    }
+
+    h2{
+
+        font-size:28px;
+
+    }
+
+    h3{
+
+        font-size:22px;
+
+    }
+
+    .frase{
+
+        font-size:17px;
+
+    }
+
+    button{
+
+        width:90%;
+
+    }
+
+    .gift-box{
+
+        font-size:100px;
+
+    }
+
+}
